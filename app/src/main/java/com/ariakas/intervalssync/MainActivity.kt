@@ -60,6 +60,9 @@ class MainActivity : AppCompatActivity() {
         binding.days.setText(keys.days.toString())
         applyOptionsToUi(options)
         binding.summaryText.text = prefs.summary()
+
+        binding.progressActivities.isIndeterminate = false
+        binding.progressHealth.isIndeterminate = false
         setProgress("activities", 0, 100)
         setProgress("health", 0, 100)
 
@@ -145,6 +148,8 @@ class MainActivity : AppCompatActivity() {
         isSyncing = true
         binding.syncNow.isEnabled = false
         binding.syncNow.text = "SINCRONIZANDO..."
+        binding.progressActivities.isIndeterminate = false
+        binding.progressHealth.isIndeterminate = false
         setProgress("activities", 0, 100)
         setProgress("health", 0, 100)
 
@@ -194,10 +199,12 @@ class MainActivity : AppCompatActivity() {
         val percent = if (total <= 0) 100 else ((completed * 100f) / total).toInt().coerceIn(0, 100)
         when (type) {
             "activities" -> {
+                binding.progressActivities.isIndeterminate = false
                 binding.progressActivities.progress = percent
                 binding.progressActivitiesText.text = "$percent%"
             }
             "health" -> {
+                binding.progressHealth.isIndeterminate = false
                 binding.progressHealth.progress = percent
                 binding.progressHealthText.text = "$percent%"
             }
