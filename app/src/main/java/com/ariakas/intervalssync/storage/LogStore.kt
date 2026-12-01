@@ -20,8 +20,12 @@ class LogStore(context: Context) {
         sp.edit().putString("log_text", trimmed).apply()
     }
 
-    fun readAll(): String {
+    fun read(): String {
         return sp.getString("log_text", "") ?: ""
+    }
+
+    fun readAll(): String {
+        return read()
     }
 
     @Synchronized
