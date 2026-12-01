@@ -13,21 +13,22 @@
 
         <TextView
             style="@style/ScreenTitle"
-            android:text="Formatos por destino" />
+            android:text="Formatos" />
 
         <TextView
             style="@style/Subtitle"
-            android:text="Elige qué tipo de archivo usar en cada exportación"
             android:paddingTop="4dp"
-            android:paddingBottom="14dp" />
+            android:paddingBottom="14dp"
+            android:text="Elige el formato de exportación por destino"
+            android:textSize="14sp" />
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical"
+            android:layout_marginBottom="14dp"
             android:background="@drawable/card_bg"
-            android:padding="16dp"
-            android:layout_marginBottom="14dp">
+            android:orientation="vertical"
+            android:padding="16dp">
 
             <TextView
                 style="@style/CardTitle"
@@ -35,9 +36,10 @@
 
             <TextView
                 style="@style/Subtitle"
-                android:text="FIT original, FIT procesado Intervals, GPX o TCX"
                 android:paddingTop="2dp"
-                android:paddingBottom="8dp" />
+                android:paddingBottom="8dp"
+                android:text="FIT original, FIT procesado Intervals, GPX o TCX"
+                android:textSize="13sp" />
 
             <Spinner
                 android:id="@+id/spinnerRunalyzeFormat"
@@ -51,10 +53,10 @@
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical"
+            android:layout_marginBottom="14dp"
             android:background="@drawable/card_bg"
-            android:padding="16dp"
-            android:layout_marginBottom="14dp">
+            android:orientation="vertical"
+            android:padding="16dp">
 
             <TextView
                 style="@style/CardTitle"
@@ -62,9 +64,10 @@
 
             <TextView
                 style="@style/Subtitle"
-                android:text="Formato enviado al subir actividades a Strava"
                 android:paddingTop="2dp"
-                android:paddingBottom="8dp" />
+                android:paddingBottom="8dp"
+                android:text="Formato enviado al subir actividades a Strava"
+                android:textSize="13sp" />
 
             <Spinner
                 android:id="@+id/spinnerStravaFormat"
@@ -78,10 +81,10 @@
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical"
+            android:layout_marginBottom="16dp"
             android:background="@drawable/card_bg"
-            android:padding="16dp"
-            android:layout_marginBottom="16dp">
+            android:orientation="vertical"
+            android:padding="16dp">
 
             <TextView
                 style="@style/CardTitle"
@@ -89,9 +92,10 @@
 
             <TextView
                 style="@style/Subtitle"
-                android:text="Formato guardado en la carpeta seleccionada"
                 android:paddingTop="2dp"
-                android:paddingBottom="8dp" />
+                android:paddingBottom="8dp"
+                android:text="Formato guardado en la carpeta seleccionada"
+                android:textSize="13sp" />
 
             <Spinner
                 android:id="@+id/spinnerDriveFormat"
@@ -107,28 +111,33 @@
             android:layout_width="match_parent"
             android:layout_height="52dp"
             android:background="@drawable/gradient_button"
-            android:text="GUARDAR FORMATOS"
+            android:text="GUARDAR"
             android:textColor="@color/bg"
-            android:textStyle="bold"
-            android:textSize="15sp" />
+            android:textSize="15sp"
+            android:textStyle="bold" />
 
         <TextView
             android:id="@+id/formatsStatus"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
-            android:padding="12dp"
             android:background="@drawable/card_bg"
+            android:fontFamily="monospace"
+            android:padding="12dp"
             android:text="Selecciona un formato para cada destino y pulsa Guardar."
             android:textColor="@color/text_secondary"
-            android:textSize="13sp"
-            android:fontFamily="monospace" />
+            android:textSize="13sp" />
 
         <Button
             android:id="@+id/backFromFormats"
             style="@style/OutlineAction"
-            android:layout_marginTop="12dp"
-            android:text="VOLVER AL PANEL" />
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="14dp"
+            android:minWidth="0dp"
+            android:text="VOLVER"
+            android:textSize="14sp"
+            android:textStyle="bold" />
 
     </LinearLayout>
 </ScrollView>
