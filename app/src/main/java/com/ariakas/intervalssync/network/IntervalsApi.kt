@@ -22,7 +22,13 @@ class IntervalsApi(private val apiKey: String) {
         val url = "https://intervals.icu/api/v1/athlete/0"
         val body = requestBytes("GET", url, null)
         if (body.isEmpty()) {
-            throw HttpFailure(200, "Respuesta vacía de Intervals.icu", null)
+            throw HttpFailure(
+                service = "intervals",
+                endpoint = url,
+                code = 200,
+                response = "Respuesta vacía de Intervals.icu",
+                sentPayload = null
+            )
         }
     }
 
@@ -87,6 +93,8 @@ class IntervalsApi(private val apiKey: String) {
 
             if (code !in 200..299) {
                 throw HttpFailure(
+                    service = "intervals",
+                    endpoint = urlStr,
                     code = code,
                     response = bytes.toString(Charsets.UTF_8),
                     sentPayload = payload
