@@ -44,7 +44,7 @@ class SyncManager(
         val needsActivities = options.strava || options.runalyzeActivities || options.drive
 
         if (needsActivities) {
-            val activities = intervals.activities(start, end)
+            val activities: List<IntervalsApi.ActivityItem> = intervals.activities(start, end)
             val accessToken = if (options.strava) strava.accessToken() else ""
 
             progress("activities", 0, activities.size)
