@@ -17,17 +17,18 @@
 
         <TextView
             style="@style/Subtitle"
-            android:text="Sincronización modular desde Intervals.icu"
             android:paddingTop="4dp"
-            android:paddingBottom="14dp" />
+            android:paddingBottom="14dp"
+            android:text="Sincronización modular desde Intervals.icu"
+            android:textSize="14sp" />
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical"
+            android:layout_marginBottom="14dp"
             android:background="@drawable/card_bg"
-            android:padding="16dp"
-            android:layout_marginBottom="14dp">
+            android:orientation="vertical"
+            android:padding="16dp">
 
             <TextView
                 style="@style/CardTitle"
@@ -45,10 +46,10 @@
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical"
+            android:layout_marginBottom="14dp"
             android:background="@drawable/card_bg"
-            android:padding="16dp"
-            android:layout_marginBottom="14dp">
+            android:orientation="vertical"
+            android:padding="16dp">
 
             <TextView
                 style="@style/CardTitle"
@@ -96,6 +97,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="48dp"
                 android:layout_marginTop="10dp"
+                android:minWidth="0dp"
                 android:text="ELEGIR CARPETA"
                 android:textSize="14sp"
                 android:textStyle="bold" />
@@ -114,10 +116,10 @@
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical"
+            android:layout_marginBottom="14dp"
             android:background="@drawable/card_bg"
-            android:padding="16dp"
-            android:layout_marginBottom="14dp">
+            android:orientation="vertical"
+            android:padding="16dp">
 
             <TextView
                 style="@style/CardTitle"
@@ -129,6 +131,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="48dp"
                 android:layout_marginTop="10dp"
+                android:minWidth="0dp"
                 android:text="CLAVES API"
                 android:textSize="14sp"
                 android:textStyle="bold" />
@@ -139,7 +142,8 @@
                 android:layout_width="match_parent"
                 android:layout_height="48dp"
                 android:layout_marginTop="10dp"
-                android:text="FORMATO EXP."
+                android:minWidth="0dp"
+                android:text="FORMATOS"
                 android:textSize="14sp"
                 android:textStyle="bold" />
         </LinearLayout>
@@ -157,10 +161,10 @@
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical"
+            android:layout_marginTop="14dp"
             android:background="@drawable/card_bg"
-            android:padding="16dp"
-            android:layout_marginTop="14dp">
+            android:orientation="vertical"
+            android:padding="16dp">
 
             <TextView
                 style="@style/CardTitle"
@@ -181,14 +185,15 @@
                     android:orientation="vertical">
 
                     <FrameLayout
-                        android:layout_width="84dp"
-                        android:layout_height="84dp">
+                        android:layout_width="88dp"
+                        android:layout_height="88dp">
 
                         <ProgressBar
                             android:id="@+id/progressActivities"
                             android:layout_width="match_parent"
                             android:layout_height="match_parent"
                             android:indeterminate="false"
+                            android:indeterminateDrawable="@null"
                             android:max="100"
                             android:progress="0"
                             android:progressDrawable="@drawable/circle_progress" />
@@ -222,14 +227,15 @@
                     android:orientation="vertical">
 
                     <FrameLayout
-                        android:layout_width="84dp"
-                        android:layout_height="84dp">
+                        android:layout_width="88dp"
+                        android:layout_height="88dp">
 
                         <ProgressBar
                             android:id="@+id/progressHealth"
                             android:layout_width="match_parent"
                             android:layout_height="match_parent"
                             android:indeterminate="false"
+                            android:indeterminateDrawable="@null"
                             android:max="100"
                             android:progress="0"
                             android:progressDrawable="@drawable/circle_progress" />
@@ -272,6 +278,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="48dp"
                 android:layout_marginTop="12dp"
+                android:minWidth="0dp"
                 android:text="VER REGISTROS"
                 android:textSize="14sp"
                 android:textStyle="bold" />
